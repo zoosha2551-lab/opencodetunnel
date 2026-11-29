@@ -1,0 +1,16 @@
+{
+  "name": "opencodetunnel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Configurable OpenCode-compatible HTTP bridge to any OpenAI Chat Completions API",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {}
+}
